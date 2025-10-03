@@ -1,0 +1,34 @@
+# Core ML Libraries
+torch>=2.0.0
+torchvision>=0.15.0
+diffusers>=0.24.0
+transformers>=4.35.0
+accelerate>=0.25.0
+
+# Face Recognition & Processing
+insightface>=0.7.3
+opencv-python>=4.8.0
+pillow>=10.0.0
+
+# 3D Rendering
+# PyTorch3D - install separately with: pip install "git+https://github.com/facebookresearch/pytorch3d.git"
+
+# Data & Utilities
+numpy>=1.24.0
+scipy>=1.11.0
+scikit-image>=0.21.0
+matplotlib>=3.7.0
+
+# Training & Logging
+wandb>=0.16.0
+tensorboard>=2.15.0
+tqdm>=4.66.0
+
+# Configuration & I/O
+pyyaml>=6.0
+omegaconf>=2.3.0
+einops>=0.7.0
+
+# Optional but recommended
+xformers>=0.0.22  # For memory-efficient attention
+safetensors>=0.4.0  # For safe model serialization
